@@ -1,0 +1,5 @@
+{
+  "name": "DrivePresenter",
+  "description": "A sleek, single-page presentation interface featuring dual embedded views for Google Drive hosted Video and PDF content.",
+  "requestFramePermissions": []
+}
